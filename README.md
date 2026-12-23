@@ -1,12 +1,12 @@
 # bgtutor-assets
 
 Prepared episodes for the Bulgarian Podcast Tutor (bgtutor), the MCP server in
-[snonux/totalrecall](https://github.com/snonux/totalrecall) (`cmd/bgtutor`,
-docs in `bgtutor/`).
+[snonux/bgtutor-mcp](https://github.com/snonux/bgtutor-mcp).
 
 Each folder under `episodes/` is one episode in the format described in
-`bgtutor/FORMAT.md` of totalrecall: `meta.json` plus `paragraphs.json`. They
-were made by following `bgtutor/PREPARE.md` there.
+[FORMAT.md](https://github.com/snonux/bgtutor-mcp/blob/main/FORMAT.md) of
+bgtutor-mcp: `meta.json` plus `paragraphs.json`. They were made by following
+[PREPARE.md](https://github.com/snonux/bgtutor-mcp/blob/main/PREPARE.md) there.
 
 | Episode | Source | Paragraphs | Level |
 |---|---|---|---|
@@ -25,9 +25,9 @@ and three original practice tests. Start with
 
 ## Adding an episode
 
-Prepare it in a totalrecall checkout (`bgtutor/data/episodes/<id>/`), run
+Prepare it in a bgtutor-mcp checkout (`data/episodes/<id>/`), run
 `go run ./cmd/bgtutor validate <id>` and `go run ./cmd/bgtutor publish <id>`,
-then copy the folder into `episodes/` here and commit.
+then move the folder into `episodes/` here and commit.
 
 ## Serving an episode
 
